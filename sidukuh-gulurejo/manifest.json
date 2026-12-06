@@ -1,0 +1,8 @@
+{
+  "name": "SIDUKUH - Kependudukan Kragilan",
+  "short_name": "SIDUKUH",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f294a",
+  "theme_color": "#0f294a"
+}
